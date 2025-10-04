@@ -1,0 +1,1 @@
+# ChatGPT- hez teszt readme
